@@ -6,6 +6,7 @@ Backend Software Engineer specialized in Go (Golang), with experience in fintech
 
 I focus on designing scalable distributed systems, consistently applying strong engineering practices and continuous performance optimization. I complement this experience with personal projects and freelance work, always with a focus on building products that solve real problems.
 
+**[CV](https://erik-sostenes.github.io/sources/CV.pdf)**
 ---
 
 ## 🛠️ Tech Stack
