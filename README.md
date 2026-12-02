@@ -2,16 +2,9 @@
 
 **Backend Software Engineer | Go (Golang) · Fintech · Distributed Systems · Platform Engineering**
 
-Software engineer specialized in **Go (Golang)**, with experience in **fintech**, **distributed systems**, and a strong focus on **Platform Engineering**.
+Backend Software Engineer specialized in Go (Golang), with experience in fintech, distributed systems, and a strong focus on Platform Engineering. I have worked at Cicada, an electronic trading platform for bond markets in LatAm, and I am currently at Rubidex, where I technically lead backend development for Rubivault while actively contributing to infrastructure decisions alongside the platform team.
 
-I currently technically lead backend development for **Rubivault** at **Rubidex**, while actively contributing to infrastructure decisions alongside the platform team. Previously, I worked at **Cicada**, an electronic trading platform for bond markets in LatAm.
-
-**What I focus on:**
-- Designing scalable distributed systems
-- Applying strong engineering practices
-- Continuous performance optimization
-
-I complement my experience with personal projects and freelance work, always with a focus on building products that solve real problems.
+I focus on designing scalable distributed systems, consistently applying strong engineering practices and continuous performance optimization. I complement this experience with personal projects and freelance work, always with a focus on building products that solve real problems.
 
 ---
 
